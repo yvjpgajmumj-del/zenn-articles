@@ -3,7 +3,7 @@ title: "写真をサーバーに送らずに「戦闘力」を判定するWebゲ
 emoji: "📸"
 type: "tech"
 topics: ["cloudflareworkers", "javascript", "webworker", "個人開発", "ai"]
-published: false
+published: true
 ---
 
 ## はじめに
@@ -105,7 +105,7 @@ AIコメントは1日3回までにしています。それ以降も、SCANその
 
 今は、**JavaScriptが動いて画面が表示されたときだけ**表示回数を数えるように直しています。詳しくはnoteに書きました。
 
-（noteの記事のURL）
+https://note.com/novel_avocet7953/n/n5e6e40e9ba48
 
 ## おわりに
 
